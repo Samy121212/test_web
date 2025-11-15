@@ -1,0 +1,18 @@
+{
+  "scenes": [
+    {
+      "title": "Test Simple OK",
+      "videoLength": 10,
+      "thumbnailUrl": "",
+      "sources": [
+        {
+          "name": "test",
+          "uri": "https://cdn.cloudflare.steamstatic.com/steam/apps/256658589/movie480.mp4",
+          "resolution": "4k",
+          "stereo": "mono",
+          "screenType": "flat"
+        }
+      ]
+    }
+  ]
+}
